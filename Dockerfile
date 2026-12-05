@@ -24,7 +24,7 @@ RUN if [ -f /cachi2/cachi2.env ]; then . /cachi2/cachi2.env; fi && \
 ############################
 # STEP 2 build a small image
 ############################
-FROM registry.access.redhat.com/hi/go:latest-fips@sha256:b793b36bc6129d842d28f051681deb7907aae8b9b40e894fcd62e0fb2c1eaad5
+FROM registry.access.redhat.com/hi/go:latest-fips@sha256:03882cd10e2f4d6302e3613f60ed4098a42e3ac8ee72f6f49d20d6fd58903a54
 
 WORKDIR /
 
